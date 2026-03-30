@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#23422a"/>
+
+  <!-- Spoon: drawn vertical, rotated -45° around centre so bowl sits top-left -->
+  <g transform="rotate(-45, 16, 16)">
+    <ellipse cx="16" cy="8" rx="4" ry="5" fill="white"/>
+    <rect x="14.5" y="12.5" width="3" height="14" rx="1.5" fill="white"/>
+  </g>
+
+  <!-- Knife: drawn vertical, rotated +45° around centre so tip sits top-right -->
+  <g transform="rotate(45, 16, 16)">
+    <path d="M14.5 5 L17.5 5 Q18.5 12 18 14 L14 14 Q13.5 12 14.5 5Z" fill="white"/>
+    <rect x="14.5" y="14" width="3" height="13" rx="1.5" fill="white"/>
+  </g>
+</svg>
