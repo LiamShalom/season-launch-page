@@ -41,13 +41,14 @@ export default function Waitlist() {
         </div>
 
         <h2 className="text-5xl md:text-7xl text-primary mb-8 relative z-10">
-          Ready to start <br />
-          <span className="italic">your Season?</span>
+          Cook with people <br />
+          <span className="italic">you actually trust</span>
         </h2>
 
         <p className="text-xl text-on-surface-variant max-w-xl mx-auto mb-12 font-body not-italic relative z-10">
-          Join our private waitlist for the Winter release. We&apos;re opening
-          the doors to one kitchen at a time to ensure a perfect harvest.
+          Join the waitlist for Season — the social recipe network where every
+          recommendation comes from someone whose taste you already know.
+          Opening kitchen by kitchen.
         </p>
 
         <AnimatePresence mode="wait">
@@ -82,7 +83,7 @@ export default function Waitlist() {
                 disabled={status === "loading"}
                 className="bg-primary text-on-primary px-10 py-5 rounded-full font-bold font-body hover:scale-105 transition-transform shadow-xl shadow-primary/20 disabled:opacity-70"
               >
-                {status === "loading" ? "Joining…" : "Enter Kitchen"}
+                {status === "loading" ? "Joining…" : "Join the Network"}
               </button>
             </motion.form>
           )}
@@ -100,9 +101,15 @@ export default function Waitlist() {
             </span>
           </div>
           <div className="flex items-center gap-2">
+            <span className="material-symbols-outlined text-on-surface text-base">group</span>
+            <span className="font-bold text-sm tracking-tighter font-body not-italic text-on-surface">
+              TRUST-FIRST
+            </span>
+          </div>
+          <div className="flex items-center gap-2">
             <span className="material-symbols-outlined text-on-surface text-base">eco</span>
             <span className="font-bold text-sm tracking-tighter font-body not-italic text-on-surface">
-              TRUSTED PALATES
+              NO ADS
             </span>
           </div>
         </div>

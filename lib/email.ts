@@ -1,9 +1,8 @@
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function addToWaitlist(email: string): Promise<void> {
   if (!process.env.RESEND_API_KEY) throw new Error("RESEND_API_KEY is not set");
+  const resend = new Resend(process.env.RESEND_API_KEY);
   if (!process.env.RESEND_SEGMENT_ID) throw new Error("RESEND_SEGMENT_ID is not set");
   if (!process.env.WAITLIST_NOTIFY_EMAIL) throw new Error("WAITLIST_NOTIFY_EMAIL is not set");
 

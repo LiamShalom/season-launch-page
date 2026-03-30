@@ -37,8 +37,8 @@ export default function Features() {
               </span>
               <h3 className="text-4xl text-primary mb-4">Season&apos;s Digital Heirloom</h3>
               <p className="text-lg text-on-surface-variant max-w-md font-body not-italic">
-                Every recipe is a story. Tag by family member, occasion, or season.
-                Never lose your mother&apos;s secret spice blend again.
+                Every recipe is a story. Tag by family member, occasion, or season. Never lose your
+                mother&apos;s secret spice blend again.
               </p>
             </div>
             <div className="mt-12 transform translate-y-12 group-hover:translate-y-0 transition-transform duration-500">
@@ -50,7 +50,7 @@ export default function Features() {
             </div>
           </motion.div>
 
-          {/* The Journal */}
+          {/* The Season Journal */}
           <motion.div
             className="md:col-span-5 bg-primary text-on-primary rounded-[2rem] p-12 flex flex-col justify-between relative overflow-hidden"
             initial={{ opacity: 0, y: 20 }}
@@ -63,17 +63,17 @@ export default function Features() {
               </span>
               <h3 className="text-4xl mb-4 text-on-primary-container">The Season Journal</h3>
               <p className="text-lg opacity-80 font-body not-italic">
-                Chronicle your culinary journey. Notes on what worked, what
-                didn&apos;t, and what changed the second time around.
+                Chronicle your culinary journey. Notes on what worked, what didn&apos;t, and what
+                changed the second time around.
               </p>
             </div>
 
             <div className="bg-surface-container-lowest/10 backdrop-blur-md p-6 rounded-2xl mt-8 relative z-10">
               <p className="italic font-headline text-xl mb-4">
-                &ldquo;Added an extra pinch of saffron—perfect with the grilled seabass.&rdquo;
+                &ldquo;Added an extra pinch of saffron — perfect with the grilled seabass.&rdquo;
               </p>
-              <p className="text-xs uppercase tracking-widest font-bold font-body not-italic">
-                Entry #42 • Oct 12
+              <p className="text-xs uppercase tracking-widest font-bold font-body not-italic opacity-70">
+                Entry #42 · Oct 12
               </p>
             </div>
 
@@ -82,7 +82,7 @@ export default function Features() {
             </div>
           </motion.div>
 
-          {/* Smart Scraping */}
+          {/* Smart Scraper */}
           <motion.div
             className="md:col-span-12 bg-secondary-container text-on-secondary-container rounded-[2rem] p-12 flex flex-col md:flex-row items-center gap-12"
             initial={{ opacity: 0, y: 20 }}
@@ -95,9 +95,8 @@ export default function Features() {
               </span>
               <h3 className="text-4xl text-primary mb-4">Season Smart Scraper</h3>
               <p className="text-lg leading-relaxed font-body not-italic">
-                Paste any URL. We strip the ads, the life stories, and the fluff,
-                leaving you with only the ingredients and instructions you need.
-                Pure, curated utility.
+                Paste any URL. We strip the ads, the life stories, and the fluff, leaving you with
+                only the ingredients and instructions you need. Pure, curated utility.
               </p>
             </div>
             <div className="md:w-1/2 flex gap-4 overflow-hidden">
